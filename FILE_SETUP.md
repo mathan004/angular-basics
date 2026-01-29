@@ -24,3 +24,29 @@ my-app/
 ├── .gitignore               # Git ignore file
 ├── README.md                # Project info
 └── karma.conf.js            # Test config (if included)
+
+
+
+
+main.ts	Start Angular app
+index.html	Main HTML page
+
+
+## main.ts
+
+Angular app starts from main.ts
+
+It loads the root component (AppComponent)
+
+📌 Simple meaning:
+👉 main.ts = start engine of Angular app 🚀
+
+
+## index.html
+
+Browser opens index.html
+
+Angular injects app into <app-root>
+
+📌 Simple meaning:
+👉 index.html = base page of Angular app 🌐
